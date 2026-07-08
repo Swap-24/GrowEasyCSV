@@ -1,0 +1,42 @@
+Date Created,Lead Full Name,Contact Email,Phone Number,Organization,City,State,Country,Campaign / Source,Current Status,Assigned Rep,Possession In,Notes / Remarks
+2026-07-01,Amit Sharma,amit.sharma@example.com,+91 98765 43210,Sharma Tech,Mumbai,Maharashtra,India,leads_on_demand,"Good lead, follow up next week",Rajesh Kumar,Immediate,Looking for a 2BHK flat.
+"July 2, 2026",Priya Patel,priya.patel@example.com; priya.p@work.com,9876543211,,Ahmedabad,Gujarat,,Eden Park,Interested but busy,Sarah Connor,6 months,Also contact on secondary email.
+03/07/2026,John Doe,john.doe@gmail.com,1234567890,Google,New York,NY,USA,meridian_tower,"Deal closed, payment received",Rajesh Kumar,Immediate,Needs invoice sent.
+2026-07-04,,sarah.jones@example.com,,Jones & Co,Chicago,IL,USA,facebook_leads,,Michael Scott,1 year,No phone provided.
+2026-07-05,Rahul Verma,,9811122233,Verma Logistics,Delhi,Delhi,India,Sarjapur plots campaign,Disconnected / switched off,Rajesh Kumar,,No email in row.
+2026-07-06,Spam User,,,,,,,unrelated_source,Wrong number / spam,,,Test spam row without contact info (should be skipped).
+07/07/2026,Vikram Singh,vikram.s@example.com,+91 99999 88888,Singh Realty,Jaipur,Rajasthan,India,varah_swamy,"Good lead, follow up",Sarah Connor,Ready to move,Very hot lead.
+2026-07-08,Invalid Email Row,invalid-email-format,9888877777,Fake Corp,Pune,Maharashtra,India,leads_on_demand,No answer,Michael Scott,,Should extract phone but clear/ignore invalid email or keep it as non-email.
+2026-07-08,No Contact Person,test@example.com,9111122222,,Bengaluru,Karnataka,India,eden park,Interested,Sarah Connor,,
+2026-07-01,Emily Watson,emily@example.co.uk,+44 7911 123456,,London,,UK,meridian-tower,Sale done,Rajesh Kumar,,Paid full amount.
+2026-07-02,Rajesh Gupta,rajesh.gupta@example.com,+91-99222-33333,Gupta Exports,Indore,MP,India,Sarjapur plots,Follow up,Michael Scott,Immediate,Wants site visit.
+2026-07-03,Ananya Roy,ananya.roy@example.com,9988776655,,Kolkata,West Bengal,India,leads_on_demand,Connected,Sarah Connor,3 months,
+2026-07-04,David Miller,david.m@example.com,14155552671,Miller Group,San Francisco,CA,US,meridian_tower,Junk lead,Michael Scott,,Not interested anymore.
+2026-07-05,Sneha Reddy,sneha.reddy@example.com,9000011111,,Hyderabad,Telangana,India,Varah Swamy,Good lead,Rajesh Kumar,Immediate,
+2026-07-06,Michael Chang,michael.chang@example.com,,Chang Enterprises,Seattle,WA,USA,leads_on_demand,Follow up,Sarah Connor,,Email only.
+2026-07-07,Karan Johar,,9822233344,Dharma,,Maharashtra,India,Eden Park,Sale done,Rajesh Kumar,,
+2026-07-08,George Bush,george@example.com,12024561111,,Washington,DC,USA,unrelated,No answer,,,
+2026-07-01,Aisha Khan,aisha.khan@example.com,+91 98333 44444,,Mumbai,Maharashtra,India,leads_on_demand,Good lead,Rajesh Kumar,6 months,
+2026-07-02,Siddharth Malhotra,,98444 55555,,Delhi,Delhi,India,Sarjapur plots,Disconnected,Sarah Connor,,
+2026-07-03,Deepika Padukone,deepika@example.com,9855566666,DP Films,Bangalore,Karnataka,India,Eden Park,Sale done,Michael Scott,Immediate,
+2026-07-04,Ranveer Singh,ranveer@example.com; rs@example.com,9866677777,RS Films,Bangalore,Karnataka,India,Eden Park,Connected,Michael Scott,Immediate,
+2026-07-05,Alia Bhatt,alia@example.com,,Alia Corp,Mumbai,Maharashtra,India,leads_on_demand,Follow up,Rajesh Kumar,,
+2026-07-06,Ranbir Kapoor,ranbir@example.com,+91 98777 88888,,Mumbai,Maharashtra,India,leads_on_demand,Good lead,Rajesh Kumar,,
+2026-07-07,Katrina Kaif,,9888899999,,London,,UK,meridian_tower,Junk lead,Sarah Connor,,
+2026-07-08,Vicky Kaushal,vicky@example.com,9899900000,,Mumbai,Maharashtra,India,meridian_tower,Follow up,Michael Scott,,
+2026-07-01,Kiara Advani,kiara@example.com,9900011111,,Mumbai,Maharashtra,India,leads_on_demand,Sale done,Rajesh Kumar,,
+2026-07-02,Sidharth M,sidharth@example.com,9911122222,,Delhi,Delhi,India,Sarjapur plots,Disconnected,Sarah Connor,,
+2026-07-03,Varun Dhawan,varun@example.com,+91 99222 33333,,Mumbai,Maharashtra,India,Eden Park,Connected,Michael Scott,,
+2026-07-04,Natasha Dalal,natasha@example.com,,Natasha Designs,Mumbai,Maharashtra,India,leads_on_demand,Follow up,Rajesh Kumar,,
+2026-07-05,Anushka Sharma,anushka@example.com,9933344444,,Mumbai,Maharashtra,India,leads_on_demand,Good lead,Rajesh Kumar,,
+2026-07-06,Virat Kohli,virat@example.com,9944455555,,Delhi,Delhi,India,leads_on_demand,Sale done,Rajesh Kumar,,
+2026-07-07,K L Rahul,rahul@example.com,9955566666,,Bangalore,Karnataka,India,Eden Park,Connected,Sarah Connor,,
+2026-07-08,Athiya Shetty,athiya@example.com,,Athiya Corp,Mumbai,Maharashtra,India,leads_on_demand,Follow up,Sarah Connor,,
+2026-07-01,Hardik Pandya,hardik@example.com,9966677777,,Baroda,Gujarat,India,leads_on_demand,Sale done,Rajesh Kumar,,
+2026-07-02,Natasa Stankovic,natasa@example.com,9977788888,,Mumbai,Maharashtra,India,Sarjapur plots,Disconnected,Sarah Connor,,
+2026-07-03,Krunal Pandya,krunal@example.com,+91 99888 99999,,Baroda,Gujarat,India,Eden Park,Connected,Michael Scott,,
+2026-07-04,Pankaj Tripathi,pankaj@example.com,,Tripathi Arts,Patna,Bihar,India,leads_on_demand,Follow up,Rajesh Kumar,,
+2026-07-05,Manoj Bajpayee,manoj@example.com,9999900000,,Patna,Bihar,India,leads_on_demand,Good lead,Rajesh Kumar,,
+2026-07-06,Nawazuddin Siddiqui,nawaz@example.com,9900099000,,Budhana,UP,India,leads_on_demand,Sale done,Rajesh Kumar,,
+2026-07-07,Spam User 2,,,,,,,website,Not interested,,,Invalid row no contact (should be skipped).
+2026-07-08,Irrfan Khan,irrfan@example.com,9988998899,,Jaipur,Rajasthan,India,Eden Park,Connected,Sarah Connor,,

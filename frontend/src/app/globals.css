@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #FAFAF9;
+  --bg-elevated: #FFFFFF;
+  --border: #E4E1DA;
+  --text: #17181C;
+  --text-muted: #6B6E76;
+  --accent: #2F6F4F;
+  --accent-soft: #E4F0E9;
+  --danger: #B3452C;
+  --danger-soft: #F6E7E2;
+}
+
+.dark {
+  --bg: #0B0D10;
+  --bg-elevated: #15171B;
+  --border: #262A31;
+  --text: #EDEDEC;
+  --text-muted: #9A9DA6;
+  --accent: #5FBF8F;
+  --accent-soft: #17251E;
+  --danger: #E08464;
+  --danger-soft: #2A1B16;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+.mono {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
