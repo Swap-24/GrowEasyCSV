@@ -117,7 +117,6 @@ async function callGeminiWithRetry(prompt: string, attempt = 1): Promise<any> {
   try {
     const result = await model.generateContent(prompt);
     let text = result.response.text();
-    // Clean up markdown code blocks if present
     if (text.startsWith("```")) {
       text = text.replace(/^```json\s*/i, "").replace(/```$/, "").trim();
     }
@@ -125,7 +124,6 @@ async function callGeminiWithRetry(prompt: string, attempt = 1): Promise<any> {
   } catch (err: any) {
     if (attempt < MAX_RETRIES) {
       let backoffMs = 1000 * 2 ** (attempt - 1);
-      // Wait significantly longer on 429/rate-limit/quota errors (10s, 20s, etc)
       if (err.status === 429 || err.message?.includes("429") || err.message?.includes("Quota exceeded")) {
         backoffMs = 10000 * attempt;
       }
