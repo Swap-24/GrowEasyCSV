@@ -1,0 +1,25 @@
+services:
+  # Backend Web Service
+  - type: web
+    name: groweasy-csv-backend
+    env: docker
+    dockerfilePath: backend/Dockerfile
+    dockerContext: backend
+    plan: free
+    envVars:
+      - key: PORT
+        value: 4000
+      - key: GEMINI_API_KEY
+        sync: false # Set this in the Render Dashboard
+
+  # Frontend Web Service (Next.js)
+  - type: web
+    name: groweasy-csv-frontend
+    env: node
+    plan: free
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    startCommand: npm run start
+    envVars:
+      - key: NEXT_PUBLIC_API_URL
+        sync: false # Set this to the backend's public Render URL after deploying the backend
